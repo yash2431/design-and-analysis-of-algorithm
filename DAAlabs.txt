@@ -1,0 +1,117 @@
+//bubble sort
+
+
+		best			average			worst
+
+
+100		0.000000 sec		0.000000 sec		0.000000 sec
+		
+1000		0.000000 sec		0.000000 sec		0.000000 sec
+
+10000		0.000000 sec		0.089000 sec		0.112000 sec
+
+100000		0.000000 sec		13.919000 sec		10.258000 sec
+
+
+//insertion sort
+
+
+		best			average			worst
+
+
+100		0.000000 sec		0.000000 sec		0.000000 sec
+		
+1000		0.000000 sec		0.000000 sec		0.000000 sec
+
+10000		0.000000 sec		0.033000 sec		0.049000 sec
+
+100000		0.000000 sec		2.610000 sec		5.382000 sec
+
+
+//heap sort
+
+
+		best			average			worst
+
+
+100		0.000000 sec		0.000000 sec		0.000000 sec
+		
+1000		0.000000 sec		0.000000 sec		0.000000 sec
+
+10000		0.000000 sec		0.000000 sec		0.000000 sec
+
+100000		0.014000 sec		0.021000 sec		0.014000 sec
+
+
+//selection sort
+
+
+		best			average			worst
+
+
+100		0.000000 sec		0.000000 sec		0.000000 sec
+		
+1000		0.000000 sec		0.000000 sec		0.000000 sec
+
+10000		0.041000 sec		0.047000 sec		0.044000 sec
+
+100000		4.750000 sec		4.834000 sec		4.598000 sec
+
+
+//linear search
+
+
+		best			average			worst
+
+
+100		0.000000 sec		0.000000 sec		0.000000 sec
+		
+1000		0.000000 sec		0.000000 sec		0.000000 sec
+
+10000		0.000000 sec		0.000000 sec		0.001000 sec
+
+100000		0.000000 sec		0.000000 sec		0.000000 sec
+
+
+//binary search
+
+
+		best			average			worst
+
+
+100		0.000000 sec		0.000000 sec		0.000000 sec
+		
+1000		0.000000 sec		0.000000 sec		0.000000 sec
+
+10000		0.000000 sec		0.000000 sec		0.000000 sec
+
+100000		0.000000 sec		0.000000 sec		0.000000 sec
+
+
+//quick sort
+
+
+		best			average			worst
+
+
+100		0.000000 sec		0.000000 sec		0.000000 sec
+		
+1000		0.000000 sec		0.000000 sec		0.000000 sec
+
+10000		0.000000 sec		0.000000 sec		0.000000 sec
+
+100000		------------		------------		------------
+
+
+//merge sort
+
+		best			average			worst
+
+
+100		0.000000 sec		0.000000 sec		0.000000 sec
+		
+1000		0.000000 sec		0.000000 sec		0.000000 sec
+
+10000		0.001000 sec		0.001000 sec		0.000000 sec
+
+100000		0.005000 sec		0.013000 sec		0.006000 sec
